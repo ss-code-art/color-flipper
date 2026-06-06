@@ -212,6 +212,7 @@ nav a:hover {
   color: #8aa7cc;
   font-size: 0.95rem;
 }
+
 .container {
   width: min(1120px, 100% - 40px);
   margin: 0 auto;
