@@ -1,13 +1,13 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Color Flipper OP</title>
-  <link rel ="stylesheet" href="index.css">
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
-  <a class="brand">Clipper</a>
+  <a class="brand">CLIPPER</a>
   <button id="navToggle">☰ Menu</button>
 
   <nav id="navbar">
@@ -19,27 +19,50 @@
     </ul>
   </nav>
 
+  <main class="index-main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-sub">Choose your crewmate color</p>
+        <h1>Pick a color. Stay sus.</h1>
+        <p class="hero-text">Select your avatar's shade from the deck below, then watch your crewmate glow with the chosen color.</p>
+      </div>
+      <div class="crewmate-preview">
+        <div class="crewmate" id="crewmate">
+          <div class="visor"></div>
+          <div class="backpack"></div>
+        </div>
+      </div>
+    </section>
 
-  <div class="button-container">
-    <button id="cyan" class="color-btn">Cyan</button>
-    <button id="blue" class="color-btn">Blue</button>
-    <button id="red" class="color-btn">Red</button>
-    <button id="brown" class="color-btn">Brown</button>
-    <button id="orange" class="color-btn">Orange</button>
-    <button id="yellow" class="color-btn">Yellow</button>
-    <button id="banana" class="color-btn">Banana</button>
-    <button id="pink" class="color-btn">Pink</button>
-    <button id="purple" class="color-btn">Purple</button>
-    <button id="green" class="color-btn">Green</button>
-    <button id="lime" class="color-btn">Lime</button>
-    <button id="white" class="color-btn">White</button>
-    <button id="coral" class="color-btn">Coral</button>
-    <button id="rose" class="color-btn">Rose</button>
-    <button id="maroon" class="color-btn">Maroon</button>
-    <button id="tan" class="color-btn">Tan</button>
-    <button id="grey" class="color-btn">Grey</button>
-    <button id="black" class="color-btn">Black</button>
-  </div>
+    <section class="selectors">
+      <h2>Color Selector</h2>
+      <div class="button-container">
+        <button data-color="#38fedc" class="color-btn" style="background:#38fedc;color:#051116">Cyan</button>
+        <button data-color="#132ed1" class="color-btn" style="background:#132ed1;color:#fff">Blue</button>
+        <button data-color="#c51111" class="color-btn" style="background:#c51111;color:#fff">Red</button>
+        <button data-color="#71491e" class="color-btn" style="background:#71491e;color:#fff">Brown</button>
+        <button data-color="#ef7d0d" class="color-btn" style="background:#ef7d0d;color:#121212">Orange</button>
+        <button data-color="#f5f557" class="color-btn" style="background:#f5f557;color:#121212">Yellow</button>
+        <button data-color="#fffdbe" class="color-btn" style="background:#fffdbe;color:#121212">Banana</button>
+        <button data-color="#ed54ba" class="color-btn" style="background:#ed54ba;color:#fff">Pink</button>
+        <button data-color="#6b2fbb" class="color-btn" style="background:#6b2fbb;color:#fff">Purple</button>
+        <button data-color="#117f2d" class="color-btn" style="background:#117f2d;color:#fff">Green</button>
+        <button data-color="#50ef39" class="color-btn" style="background:#50ef39;color:#121212">Lime</button>
+        <button data-color="#d6e0f0" class="color-btn" style="background:#d6e0f0;color:#121212">White</button>
+        <button data-color="#ec7678" class="color-btn" style="background:#ec7678;color:#121212">Coral</button>
+        <button data-color="#ecc0d3" class="color-btn" style="background:#ecc0d3;color:#121212">Rose</button>
+        <button data-color="#6c2b3c" class="color-btn" style="background:#6c2b3c;color:#fff">Maroon</button>
+        <button data-color="#928776" class="color-btn" style="background:#928776;color:#fff">Tan</button>
+        <button data-color="#708496" class="color-btn" style="background:#708496;color:#fff">Grey</button>
+        <button data-color="#000000" class="color-btn" style="background:#000000;color:#fff">Black</button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <small>© 2025 Clipper — Built by ss</small>
+    </footer>
+  </main>
+
   <script src="index.js"></script>
 </body>
 </html>
