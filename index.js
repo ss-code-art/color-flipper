@@ -1,33 +1,25 @@
-const colors = {
-      cyan: "#38fedc",
-      blue: "#132ed1",
-      red: "#c51111",
-      brown: "#71491e",
-      orange: "#ef7d0d",
-      yellow: "#f5f557",
-      banana: "#fffdbe",
-      pink: "#ed54ba",
-      purple: "#6b2fbb",
-      green: "#117f2d",
-      lime: "#50ef39",
-      white: "#d6e0f0",
-      coral: "#ec7678",
-      rose: "#ecc0d3",
-      maroon: "#6c2b3c",
-      tan: "#928776",
-      grey: "#708496",
-      black: "#000000"
-    };
+﻿const crewmate = document.getElementById("crewmate");
+const navToggle = document.getElementById("navToggle");
+const navbar = document.getElementById("navbar");
+const colorButtons = document.querySelectorAll(".color-btn");
 
-    for (let color in colors) {
-      document.getElementById(color).addEventListener("click", function () {
-        document.body.style.backgroundColor = colors[color];
-      });
-    }
+const setColor = (colorButton) => {
+  const color = colorButton.dataset.color;
+  crewmate.style.background = color;
+  document.body.style.background = `radial-gradient(circle at top, ${color}22 0%, #09111f 38%, #02040f 72%, #000 100%)`;
 
-    const navToggle = document.getElementById("navToggle");
-    const navbar = document.getElementById("navbar");
+  colorButtons.forEach((btn) => btn.classList.remove("active"));
+  colorButton.classList.add("active");
+};
 
-    navToggle.addEventListener("click", () => {
-      navbar.classList.toggle("show");
-    });
+colorButtons.forEach((button) => {
+  button.addEventListener("click", () => setColor(button));
+});
+
+navToggle.addEventListener("click", () => {
+  navbar.classList.toggle("show");
+});
+
+if (colorButtons.length > 0) {
+  setColor(colorButtons[0]);
+}
