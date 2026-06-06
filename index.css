@@ -1,21 +1,23 @@
 * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', sans-serif;
-    }
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
 
-    body {
-      transition: background-color 0.5s ease;
-      background-color: #222;
-      padding-left: 220px; /* space for nav */
-    }
+body {
+  transition: background-color 0.5s ease;
+  background-color: #222;
+  padding-left: 220px;
+  /* space for nav */
+}
 
-    #navToggle {
+#navToggle {
   position: fixed;
   top: 40px;
   left: 20px;
-  z-index: 1001; /* stays above nav */
+  z-index: 1001;
+  /* stays above nav */
   background-color: #00ffff;
   color: #000;
   border: none;
@@ -34,7 +36,8 @@ nav {
   height: 100vh;
   background-color: #111;
   color: white;
-  padding: 80px 20px 20px; /* extra top padding for h2 */
+  padding: 80px 20px 20px;
+  /* extra top padding for h2 */
   transition: left 0.4s ease;
   z-index: 999;
 }
@@ -42,9 +45,11 @@ nav {
 nav.show {
   left: 0;
 }
+
 nav h3 {
-    padding-top: 17px;
+  padding-top: 17px;
 }
+
 nav h2 {
   position: relative;
   margin-bottom: 20px;
@@ -52,56 +57,58 @@ nav h2 {
   color: #00ffff;
   text-shadow: 0 0 5px #00ffff;
 }
-    nav ul {
-      list-style: none;
-    }
 
-    nav li {
-      margin: 12px 0;
-    }
+nav ul {
+  list-style: none;
+}
 
-    nav a {
-      color: #ccc;
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.3s ease;
-    }
+nav li {
+  margin: 12px 0;
+}
 
-    nav a:hover {
-      color: #00ffff;
-    }
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
 
-    .button-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-      gap: 16px;
-      padding-top: 100px;
-      padding-right: 40px;
-    }
+nav a:hover {
+  color: #00ffff;
+}
 
-    button.color-btn {
-      padding: 12px;
-      border: none;
-      border-radius: 8px;
-      background-color: rgba(255, 255, 255, 0.1);
-      color: white;
-      font-weight: bold;
-      cursor: pointer;
-      transition: transform 0.2s ease, background-color 0.3s ease;
-      box-shadow: 0 0 8px rgba(0, 255, 255, 0.3);
-    }
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  padding-top: 100px;
+  padding-right: 40px;
+}
 
-    button.color-btn:hover {
-      transform: scale(1.05);
-      background-color: rgba(0, 255, 255, 0.2);
-    }
+button.color-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  box-shadow: 0 0 8px rgba(0, 255, 255, 0.3);
+}
 
-    h2,p{
-    padding: 40px; 
-    color: white;
-    }
+button.color-btn:hover {
+  transform: scale(1.05);
+  background-color: rgba(0, 255, 255, 0.2);
+}
 
-    .brand {
+h2,
+p {
+  padding: 40px;
+  color: white;
+}
+
+.brand {
   position: fixed;
   left: 50%;
   top: 11px;
@@ -111,19 +118,22 @@ nav h2 {
   text-align: center;
   text-shadow: 0 0 5px #00ffff;
   font-weight: bold;
-  z-index: 1001; /* stays above nav */
+  z-index: 1001;
+  /* stays above nav */
   text-decoration: none;
 }
+
 .hero-sub {
-    padding-top: 100px;
+  padding-top: 100px;
 }
 
 .site-footer {
-    padding: 20px;
-    text-align: center;
-    color: #aaa;
-    font-size: 0.9rem;
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
 }
+
 body.about-page {
   background-color: #0a0f1f;
   padding-left: 0;
@@ -144,7 +154,7 @@ body.about-page {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(circle, rgba(255,255,255,0.95) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.95) 1px, transparent 1px);
   opacity: 0.12;
   background-size: 30px 30px;
 }
@@ -252,7 +262,7 @@ body.about-page {
   height: 90px;
   border-radius: 88px 88px 100px 100px;
   background: linear-gradient(180deg, #d4f5ff 0%, #7bcff0 35%, #4ea7d7 100%);
-  box-shadow: inset 0 8px 18px rgba(255,255,255,0.5), 0 0 28px rgba(255,255,255,0.18);
+  box-shadow: inset 0 8px 18px rgba(255, 255, 255, 0.5), 0 0 28px rgba(255, 255, 255, 0.18);
 }
 
 .about-page .hero-copy {
@@ -373,4 +383,4 @@ body.about-page {
   .about-page .site-header.about-header {
     padding-top: 16px;
   }
-}        
+}
