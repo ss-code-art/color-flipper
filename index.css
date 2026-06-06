@@ -1,0 +1,127 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      transition: background-color 0.5s ease;
+      background-color: #222;
+      padding-left: 220px; /* space for nav */
+    }
+
+    #navToggle {
+  position: fixed;
+  top: 40px;
+  left: 20px;
+  z-index: 1001; /* stays above nav */
+  background-color: #00ffff;
+  color: #000;
+  border: none;
+  padding: 10px 16px;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: -220px;
+  width: 200px;
+  height: 100vh;
+  background-color: #111;
+  color: white;
+  padding: 80px 20px 20px; /* extra top padding for h2 */
+  transition: left 0.4s ease;
+  z-index: 999;
+}
+
+nav.show {
+  left: 0;
+}
+nav h3 {
+    padding-top: 17px;
+}
+nav h2 {
+  position: relative;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #00ffff;
+  text-shadow: 0 0 5px #00ffff;
+}
+    nav ul {
+      list-style: none;
+    }
+
+    nav li {
+      margin: 12px 0;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00ffff;
+    }
+
+    .button-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 16px;
+      padding-top: 100px;
+      padding-right: 40px;
+    }
+
+    button.color-btn {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.3s ease;
+      box-shadow: 0 0 8px rgba(0, 255, 255, 0.3);
+    }
+
+    button.color-btn:hover {
+      transform: scale(1.05);
+      background-color: rgba(0, 255, 255, 0.2);
+    }
+
+    h2,p{
+    padding: 40px; 
+    color: white;
+    }
+
+    .brand {
+  position: fixed;
+  left: 50%;
+  top: 11px;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  color: #00ffff;
+  text-align: center;
+  text-shadow: 0 0 5px #00ffff;
+  font-weight: bold;
+  z-index: 1001; /* stays above nav */
+  text-decoration: none;
+}
+.hero-sub {
+    padding-top: 100px;
+}
+
+.site-footer {
+    padding: 20px;
+    text-align: center;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+        
